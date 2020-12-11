@@ -1,1 +1,2 @@
-## Descarga de WordPress local
+## Instalación de WordPress en local
+
