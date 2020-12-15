@@ -6,3 +6,4 @@ Lo primero es acceder a [https://www.apachefriends.org/es/download.html](https:/
 
 Una vez descargado el instalador de XAMPP 
 
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_01.JPG)
