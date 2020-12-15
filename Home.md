@@ -1,2 +1,7 @@
 ## Instalación de WordPress en local
 
+Para instalar WordPress de forma local hace falta antes instalar otra aplicación conocida como XAMPP, como es especificado en la pagina oficial de WordPress.
+
+Lo primero es acceder a [https://www.apachefriends.org/es/download.html](https://www.apachefriends.org/es/download.html) donde podemos seleccionar el sistema operativo en el cual utilizaremos XAMPP, en el caso de esta Wiki será Windows.
+
+Una vez descargado el instalador de XAMPP 
