@@ -22,11 +22,11 @@ Una vez descargado el instalador de XAMPP lo abrimos y se nos mostrará una vent
 
 
 
-https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_05.JPG
 
 
 
-![]()
+
+![](XAMPP_05.JPG)
 ![]()
 ![]()
 ![]()
