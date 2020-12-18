@@ -8,4 +8,24 @@ Una vez descargado el instalador de XAMPP lo abrimos y se nos mostrará una vent
 
 ![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_01.JPG)
 
+
+
 ![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_02.JPG)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_03.JPG)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_04.JPG)
+
+
+
+https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_05.JPG
+
+
+
+![]()
+![]()
+![]()
