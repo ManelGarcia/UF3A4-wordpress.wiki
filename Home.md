@@ -53,3 +53,37 @@ Una vez descargado el instalador de XAMPP lo abrimos y se nos mostrará una vent
 ![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_12.JPG)
 
 
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_13.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_14.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_15.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_16.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_17.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_18.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_19.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_20.jpg)
+
+
+
+![](https://github.com/ManelGarcia/UF3A4-wordpress/blob/main/XAMPP_21.jpg)
