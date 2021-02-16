@@ -4,7 +4,7 @@ Para instalar WordPress de forma local hace falta lo siguiente:
 
 * PHP 7.3 o superior
 * MySQL 5.6 o MariaDB 10.1 o superior
-* Un sistema operativo 
+* Un sistema operativo Windows 10 o equivalente en versión
 
 Para esto antes instalar instalamos otra aplicación conocida como XAMPP, como es especificado en la pagina oficial de WordPress.
 
